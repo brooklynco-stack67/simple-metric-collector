@@ -1,0 +1,13 @@
+# brooklynco-stack67 local ignores (4149b4)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.coverage
+coverage.xml
+.mypy_cache/
